@@ -206,16 +206,5 @@ Reduce batch size or max sequence length in the optimization profile.
 ### Slow first inference
 This is normal - TensorRT engines have a warmup period. Subsequent inferences will be much faster.
 
-## 📄 License
-
-Same as IndicF5 project license.
-
-## 🙏 Credits
-
-- Based on F5-TTS TensorRT implementation
-- IndicF5 model by the IndicF5 team
-- TensorRT optimization pipeline
-
----
 
 **Status:** ✅ Ready for production use!
