@@ -1,0 +1,50 @@
+# PyTorch and CUDA dependencies
+torch>=2.0.0
+torchvision
+torchaudio
+triton
+
+# TensorRT dependencies
+tensorrt
+pycuda
+
+# ONNX dependencies
+onnx
+onnxruntime
+
+# F5-TTS and vocoder dependencies
+vocos
+einops
+torchdiffeq
+ema-pytorch
+x-transformers
+
+# Transformers and model utilities
+transformers>=4.0.0
+safetensors>=0.4.3
+huggingface-hub>=0.25.0
+cached-path
+accelerate
+
+# Audio processing
+librosa
+soundfile
+pydub
+
+# Text processing (for Indic languages)
+jieba
+rjieba
+pypinyin
+g2p_en
+cn2an
+num2words
+
+# Training and experiment tracking (optional)
+wandb
+datasets
+
+# Utilities
+matplotlib
+numpy
+scipy
+pyyaml
